@@ -1,0 +1,6 @@
+HostMass-Predictor results
+============================
+Sample: 1580 SNe Ia (real Pantheon+SH0ES)
+Best model: Ridge Regression, tuned params: {'model__alpha': 10.0}
+Test R^2: 0.093, RMSE: 1.095 dex, MAE: 0.837 dex
+Top feature by permutation importance: x1
